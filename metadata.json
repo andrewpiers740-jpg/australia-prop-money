@@ -1,0 +1,6 @@
+{
+  "name": "Australia Prop Money",
+  "description": "Premium cinematic prop banknotes for Australian film, TV, theatre, and media productions by PROP SHOP PTY LTD (ABN: 31 698 005 293). Strictly RBA compliant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

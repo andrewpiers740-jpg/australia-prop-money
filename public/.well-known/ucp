@@ -1,0 +1,9 @@
+{
+  "ucp": "1.0",
+  "merchant": "PROP SHOP PTY LTD",
+  "abn": "31 698 005 293",
+  "currency": "AUD",
+  "minOrder": 200,
+  "freeShipping": 1000,
+  "catalog": "/api/products/"
+}

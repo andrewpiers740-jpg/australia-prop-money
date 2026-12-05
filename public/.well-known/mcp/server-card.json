@@ -1,0 +1,28 @@
+{
+  "name": "Australia Prop Money MCP Server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol tools for Australian prop currency catalog, compliance checks, and order tracking",
+  "tools": [
+    {
+      "name": "search_products",
+      "description": "Search prop notes by denomination ($20, $50, $100) or style",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "check_rba_compliance",
+      "description": "Verify RBA non-genuine scale requirements (<75% size)",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "denomination": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

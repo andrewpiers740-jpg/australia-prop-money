@@ -1,0 +1,5 @@
+{
+  "issuer": "https://australiapropmoney.com.au/",
+  "authorization_endpoint": "https://australiapropmoney.com.au/admin/",
+  "token_endpoint": "https://australiapropmoney.com.au/api/admin/orders"
+}

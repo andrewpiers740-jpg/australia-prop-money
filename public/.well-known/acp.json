@@ -1,0 +1,6 @@
+{
+  "acp": "1.0",
+  "name": "Australia Prop Money ACP",
+  "endpoint": "/api/contact/",
+  "supportedProtocols": ["http", "json"]
+}

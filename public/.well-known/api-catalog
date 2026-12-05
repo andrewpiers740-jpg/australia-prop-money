@@ -1,0 +1,27 @@
+{
+  "api-catalog": {
+    "version": "1.0",
+    "services": [
+      {
+        "name": "Products API",
+        "description": "Catalog of Australian prop currency notes, bundles, and briefcases",
+        "url": "/api/products/"
+      },
+      {
+        "name": "Search API",
+        "description": "Search prop banknotes by denomination, series, and keyword",
+        "url": "/api/search/"
+      },
+      {
+        "name": "Order Submission API",
+        "description": "Place prop orders and submit wholesale studio quote requests",
+        "url": "/api/contact/"
+      },
+      {
+        "name": "Payment Details API",
+        "description": "Public copyable payment instructions by order reference",
+        "url": "/api/order/payment-details/"
+      }
+    ]
+  }
+}

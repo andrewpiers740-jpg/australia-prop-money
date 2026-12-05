@@ -1,0 +1,22 @@
+{
+  "skills": [
+    {
+      "id": "search_prop_money",
+      "name": "Search Australian Prop Currency",
+      "description": "Find Reserve Bank of Australia compliant banknotes, stacks, and production briefcases",
+      "endpoint": "/api/search/?q={query}"
+    },
+    {
+      "id": "get_product_detail",
+      "name": "Get Prop Note Detail",
+      "description": "Retrieve specifications, dimensions, and pricing for a specific prop item",
+      "endpoint": "/api/products/{slug}/"
+    },
+    {
+      "id": "track_prop_order",
+      "name": "Track Prop Order",
+      "description": "Check real-time order status and carrier tracking",
+      "endpoint": "/api/order/payment-details/?ref={ref}"
+    }
+  ]
+}

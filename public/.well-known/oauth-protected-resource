@@ -1,0 +1,4 @@
+{
+  "resource": "https://australiapropmoney.com.au/api/",
+  "authorization_servers": ["https://australiapropmoney.com.au/"]
+}
